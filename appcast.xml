@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>AuraVoice Studio Updates</title>
+    <link>https://github.com/Toanatp/auravoice-releases</link>
+    <description>AuraVoice Studio - AI Voice Cloning Tool Updates</description>
+
+    <item>
+      <title>AuraVoice Studio 2.0.0</title>
+      <pubDate>Tue, 31 Dec 2024 12:00:00 +0000</pubDate>
+      <sparkle:releaseNotesLink>https://github.com/Toanatp/auravoice-releases/releases/tag/2.0.0</sparkle:releaseNotesLink>
+      <enclosure
+        url="https://github.com/Toanatp/auravoice-releases/releases/download/2.0.0/auravoice_update.avu"
+        sparkle:version="2.0.0"
+        sparkle:shortVersionString="2.0.0"
+        sparkle:osBuild="20000"
+        sparkle:sha256="YOUR_SHA256_HASH_HERE"
+        sparkle:edSignature="YOUR_ED25519_SIGNATURE_HERE"
+        length="0"
+        type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>

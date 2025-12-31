@@ -1,0 +1,10 @@
+{
+    "version": "2.0.0",
+    "app_name": "AuraVoice Studio",
+    "files": [],
+    "remove": [],
+    "post_install": {
+        "restart_required": true,
+        "message": "AuraVoice Studio đã được cập nhật thành công!"
+    }
+}
