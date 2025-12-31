@@ -7,16 +7,16 @@
 
     <item>
       <title>AuraVoice Studio 2.0.0</title>
-      <pubDate>Tue, 31 Dec 2024 12:00:00 +0000</pubDate>
+      <pubDate>Wed, 31 Dec 2025 08:36:00 +0000</pubDate>
       <sparkle:releaseNotesLink>https://github.com/Toanatp/auravoice-releases/releases/tag/2.0.0</sparkle:releaseNotesLink>
       <enclosure
         url="https://github.com/Toanatp/auravoice-releases/releases/download/2.0.0/auravoice_update.avu"
         sparkle:version="2.0.0"
         sparkle:shortVersionString="2.0.0"
         sparkle:osBuild="20000"
-        sparkle:sha256="YOUR_SHA256_HASH_HERE"
-        sparkle:edSignature="YOUR_ED25519_SIGNATURE_HERE"
-        length="0"
+        sparkle:sha256="693EBF46557DC821614BA9599C4B395849DC40026E34B4F99D3F3BD1C4610408"
+        sparkle:edSignature="EuqpqOyrc6D7LxXcQS/P1qO9MGwnbKQasCelommkvj6Rj9/S9KnOUMINXqFRid+7Z6NjnTaDY+GuHvr9d/ZQCg=="
+        length="757"
         type="application/octet-stream" />
     </item>
   </channel>
