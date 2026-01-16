@@ -3,19 +3,19 @@
   <channel>
     <title>AuraVoice Studio Updates</title>
     <link>https://github.com/Toanatp/auravoice-releases</link>
-    <description>AuraVoice Studio - AI Voice Cloning Tool Updates</description>
+    <description>AuraVoice Studio - Test update</description>
 
     <item>
-      <title>AuraVoice Studio 2.0.0</title>
-      <pubDate>Wed, 31 Dec 2025 08:36:00 +0000</pubDate>
-      <sparkle:releaseNotesLink>https://github.com/Toanatp/auravoice-releases/releases/tag/2.0.0</sparkle:releaseNotesLink>
+      <title>AuraVoice Studio 2.0.1</title>
+      <pubDate>Fri, 16 Jan 2026 08:31:11 +0000</pubDate>
+      <sparkle:releaseNotesLink>https://github.com/Toanatp/auravoice-releases/releases/tag/2.0.1</sparkle:releaseNotesLink>
       <enclosure
-        url="https://github.com/Toanatp/auravoice-releases/releases/download/2.0.0/auravoice_update.avu"
-        sparkle:version="2.0.0"
-        sparkle:shortVersionString="2.0.0"
-        sparkle:osBuild="20000"
-        sparkle:sha256="693EBF46557DC821614BA9599C4B395849DC40026E34B4F99D3F3BD1C4610408"
-        sparkle:edSignature="EuqpqOyrc6D7LxXcQS/P1qO9MGwnbKQasCelommkvj6Rj9/S9KnOUMINXqFRid+7Z6NjnTaDY+GuHvr9d/ZQCg=="
+        url="https://github.com/Toanatp/auravoice-releases/releases/download/2.0.1/auravoice_update.avu"
+        sparkle:version="2.0.1"
+        sparkle:shortVersionString="2.0.1"
+        sparkle:osBuild="20001"
+        sparkle:sha256="9F28151BFAA18DACFE6E70596C6685CE06EB9186271E6DA0ECB619DB2157CAD5"
+        sparkle:edSignature="Vo/kQeUCsiBftWu2b0UGBIqub0JgCk6nMtpAYpaTY9LVV5xzMQPstMG8tbFeKic7l0eV4KqBxv5LXH3jMmFKDQ=="
         length="757"
         type="application/octet-stream" />
     </item>
